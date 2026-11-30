@@ -5,7 +5,7 @@
   let { onHoverProject }: { onHoverProject: (name: string | null) => void } = $props();
 
   // Hand-placed cascade of cards, one entry per project
-  const rotations = [-3, 2, -1.5, 2, -3, 2, -2];
+  const rotations = [-3, 2, -1.5, 2, -3, 2, -2, 1.5];
   const offsets = [
     { x: "calc(50% - 140px)", y: "0" },
     { x: "calc(50% - 80px)", y: "80px" },
@@ -14,6 +14,7 @@
     { x: "calc(50% - 100px)", y: "320px" },
     { x: "calc(50% - 65px)", y: "400px" },
     { x: "calc(50% - 105px)", y: "480px" },
+    { x: "calc(50% - 70px)", y: "560px" },
   ];
 
   const CARD_CLIP = "polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px)";
@@ -26,7 +27,7 @@
 
 <section id="projects" class="relative py-24 px-6">
   <div class="max-w-4xl mx-auto">
-    <div class="relative flex justify-center" style="min-height: 640px">
+    <div class="relative flex justify-center" style="min-height: 720px">
       {#each projects as p, i (p.name)}
         <a
           href={p.url}

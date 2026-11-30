@@ -103,6 +103,16 @@ export const projects: Project[] = [
     imgSize: { width: "256px", height: "auto" },
     hideGithubIcon: true
   },
+  {
+    name: "IM-GETTING-CHEESED",
+    url: "https://github.com/bcf30/IM-GETTING-CHEESED",
+    desc: "Cheese structure analysis via Otsu's method",
+    tech: "Python, Fiji/ImageJ, Streamlit",
+    img: "/images/mozzavid.avif",
+    imgPos: { top: "12%", right: "8%" },
+    imgSize: { width: "380px", height: "auto" },
+    textAlign: "right"
+  },
 ];
 
 /**
