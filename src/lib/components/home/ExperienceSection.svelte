@@ -12,7 +12,7 @@
   // Ordered newest first
   const experiences: Experience[] = [
     {
-      position: "Geospatial AI Engineer, Co-op",
+      position: "Geospatial AI Developer, Co-op",
       company: "TerreSky",
       period: "September 2026 — December 2026",
       description: "Developing software enabling AI in reality capture for asset management.",
